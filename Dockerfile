@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 # icecast     - the streaming server Roon connects to
 # ffmpeg      - captures ALSA line-in and encodes FLAC/MP3 into Icecast
